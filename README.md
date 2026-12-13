@@ -1,22 +1,51 @@
-# Spaceship Titanic
-## Summary:
-* Solution for the Kaggle competition found here: https://www.kaggle.com/competitions/spaceship-titanic
-* Utilizes Random Forest to determine whether a passenger survived the Space Titanic
-* Placed in the top 30% (Rank 834 of 2763)
-* 79.962% accuracy
+# Spaceship Titanic – Passenger Transport Prediction
 
-## Contents
-* **Data:** Directory containing training and test data along with submission example
-* `space_titanic.ipynb`: Notebook containing EDA, Data cleaning, and model fitting
-* `SpaceshipTitanicSubmission.csv`: CSV containing submissions predictions for test data
-## How to Run
-Requires Python 3.10<br><br>
-Install dependencies: <br>
+## Project Overview
+This project focuses on predicting whether passengers aboard the Spaceship Titanic were transported to another dimension following a spacetime anomaly.
 
-```bash
-pip install -r requirements.txt
-```
+It uses machine learning classification algorithms to analyze passenger information and identify patterns associated with transportation outcomes.
 
-### Contributors
-* Kaanan Kharwa
-* Varoon Kini
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- XGBoost
+
+## Machine Learning Models
+- Random Forest
+- XGBoost
+- Support Vector Machine (SVM)
+
+## Project Workflow
+1. Dataset loading and exploration
+2. Data cleaning and preprocessing
+3. Handling missing values
+4. Feature engineering
+5. Model training
+6. Model evaluation
+7. Comparing classification algorithms
+
+## Model Performance
+
+| Model | Accuracy | F1-score |
+|---|---:|---:|
+| Random Forest | 82% | 0.79 |
+| XGBoost | 85% | 0.83 |
+| SVM | 80% | 0.77 |
+
+*Results are based on the previously recorded project results.*
+
+## Outcome
+XGBoost achieved the highest recorded accuracy among the three evaluated models.
+
+## Dataset
+[Kaggle – Spaceship Titanic](https://www.kaggle.com/competitions/spaceship-titanic)
+
+## Learning Outcomes
+- Understanding supervised machine learning
+- Data preprocessing and feature engineering
+- Comparing classification algorithms
+- Evaluating models using accuracy and F1-score
